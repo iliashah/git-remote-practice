@@ -3,3 +3,4 @@ DEBUG = "False"
 DATABASE = "PostgreSQL"
 LOGIN_ENABLED = "True"
 APP_VERSION = "1.0.0"
+MAX_USERS = 100
