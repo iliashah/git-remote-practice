@@ -1,4 +1,4 @@
 APP_NAME = "MyApplication"
 DEBUG = "False"
-DATABASE = "SQLite"
+DATABASE = "PostgreSQL"
 LOGIN_ENABLED = "False"
