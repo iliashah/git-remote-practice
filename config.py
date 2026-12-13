@@ -1,4 +1,4 @@
 APP_NAME = "MyApplication"
 DEBUG = "False"
-DATABASE = "SQLite"
+DATABASE = "MYSQL"
 LOGIN_ENABLED = "True"
