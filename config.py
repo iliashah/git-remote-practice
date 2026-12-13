@@ -1,4 +1,4 @@
 APP_NAME = "MyApplication"
-DEBUG = "False"
+DEBUG = "True"
 DATABASE = "PostgreSQL"
 LOGIN_ENABLED = "True"
