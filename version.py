@@ -1,2 +1,3 @@
-VERSION = "1.2.1"
+VERSION = "1.3.0"
+RELEASE_STATUS = "Stable"
 LOCAL_BUILD = True
